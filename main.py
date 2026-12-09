@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "refactor(ai): renamed one variable; 214 files changed, 213 out of solidarity"
+ENTRY = "refactor(ai): renamed one variable; 214 files changed, 213 out of solidarity. Tests pass — I checked one!"
 OUTPUT = Path("/output/entry.txt")
 
 
